@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:53:14-08:00",
+ "generated_at": "2026-11-29T16:19:24-08:00",
  "dates": [
   {
    "date": "20261128",
@@ -3408,16 +3408,6 @@
          "name": "Allergen Friendly",
          "items": [
           {
-           "name": "Halal Chicken Thigh",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Red Red - Black Eyed Peas Stew",
            "tags": [
             "vegan-option"
@@ -3439,26 +3429,6 @@
           },
           {
            "name": "Garbanzo Beans",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Roasted Cherry Tomato",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Stir Fried Cabbage",
            "tags": [
             "vegan-option"
            ],
@@ -3497,6 +3467,40 @@
            "icons": [
             "Vegan Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Garlic Green Been Stir Fry",
+           "tags": [
+            "soybeans",
+            "sesame",
+            "vegan-option"
+           ],
+           "icons": [
+            "Soybeans",
+            "Sesame",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Baked Sweet Potato",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Halal Ground Beef",
+           "tags": [
+            "halal"
+           ],
+           "icons": [
+            "Halal",
+            "Medium Carbon Footprint"
            ]
           }
          ]
