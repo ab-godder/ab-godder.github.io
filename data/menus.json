@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:53:21-08:00",
+ "generated_at": "2026-12-04T14:31:16-08:00",
  "dates": [
   {
    "date": "20261203",
@@ -8979,7 +8979,7 @@
     {
      "slug": "caf-3",
      "name": "Café 3",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -9490,23 +9490,25 @@
            ]
           },
           {
-           "name": "Vegan Mac and Cheese Bake",
+           "name": "Halal Eggplant Parmesan",
            "tags": [
+            "milk",
             "wheat",
-            "soybeans",
             "gluten",
-            "vegan-option"
+            "vegetarian-option",
+            "halal"
            ],
            "icons": [
+            "Milk",
             "Wheat",
-            "Soybeans",
             "Gluten",
-            "Vegan Option",
+            "Vegetarian Option",
+            "Halal",
             "Low Carbon Footprint"
            ]
           },
           {
-           "name": "Sauteed Green Beans",
+           "name": "Maple Roasted Delicata Squash",
            "tags": [
             "vegan-option"
            ],
@@ -9516,7 +9518,7 @@
            ]
           },
           {
-           "name": "Steamed Broccoli Cauliflower and Carrots",
+           "name": "Steamed Green Beans",
            "tags": [
             "vegan-option"
            ],
@@ -9531,7 +9533,7 @@
          "name": "Pasta",
          "items": [
           {
-           "name": "Linguini Pasta",
+           "name": "Orechiette Pasta",
            "tags": [
             "wheat",
             "gluten",
@@ -9579,9 +9581,10 @@
            ]
           },
           {
-           "name": "Garlic Toast",
+           "name": "Hawaiian Dinner Roll",
            "tags": [
             "milk",
+            "egg",
             "wheat",
             "soybeans",
             "gluten",
@@ -9590,6 +9593,7 @@
            ],
            "icons": [
             "Milk",
+            "Egg",
             "Wheat",
             "Soybeans",
             "Gluten",
@@ -9634,16 +9638,6 @@
            ]
           },
           {
-           "name": "Roasted Russet Potato",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Wild Rice",
            "tags": [
             "vegan-option"
@@ -9655,6 +9649,16 @@
           },
           {
            "name": "Brussels Sprouts",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Steamed Potato",
            "tags": [
             "vegan-option"
            ],
@@ -9679,7 +9683,7 @@
            ]
           },
           {
-           "name": "Broccoli Cheddar Soup",
+           "name": "Tomato Bisque Soup",
            "tags": [
             "milk",
             "vegetarian-option",
@@ -9689,7 +9693,7 @@
             "Milk",
             "Vegetarian Option",
             "Halal",
-            "Medium Carbon Footprint"
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -10742,7 +10746,7 @@
     {
      "slug": "clark-kerr",
      "name": "Clark Kerr",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -11015,6 +11019,13 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Grits",
+           "tags": [],
+           "icons": [
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
@@ -11188,6 +11199,16 @@
            ],
            "icons": [
             "Soybeans",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Housemade Cajun Potato Chips",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
             "Vegan Option",
             "Low Carbon Footprint"
            ]
@@ -11773,22 +11794,6 @@
            ]
           },
           {
-           "name": "Blueberry Pie",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option",
-            "kosher"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Kosher",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Pumpkin Pie",
            "tags": [
             "milk",
@@ -11804,6 +11809,24 @@
             "Wheat",
             "Gluten",
             "Vegetarian Option",
+            "Halal",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Vegan Midnight Cookie",
+           "tags": [
+            "wheat",
+            "soybeans",
+            "gluten",
+            "vegan-option",
+            "halal"
+           ],
+           "icons": [
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Vegan Option",
             "Halal",
             "Low Carbon Footprint"
            ]
@@ -12611,7 +12634,7 @@
     {
      "slug": "crossroads",
      "name": "Crossroads",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 4:00 p.m.",
@@ -12894,16 +12917,6 @@
            ]
           },
           {
-           "name": "Vegan Coleslaw",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Steamed Peas and Carrots",
            "tags": [
             "vegan-option"
@@ -13067,26 +13080,6 @@
             "Wheat",
             "Gluten",
             "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Hush Puppies and Remoulade",
-           "tags": [
-            "milk",
-            "egg",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
            ]
           },
           {
@@ -14786,7 +14779,7 @@
     {
      "slug": "foothill",
      "name": "Foothill",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -16177,7 +16170,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -16915,7 +16908,7 @@
     {
      "slug": "the-golden-bear-caf",
      "name": "The Golden Bear Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:30 a.m. - 10:59 a.m.",
       "11:00 a.m. - 7:00 p.m."
@@ -17430,7 +17423,7 @@
     {
      "slug": "local-x-design",
      "name": "Local x Design",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
@@ -18093,7 +18086,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -18120,7 +18113,7 @@
     {
      "slug": "qualcomm-caf",
      "name": "Qualcomm Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 4:00 p.m."
@@ -18661,7 +18654,7 @@
     {
      "slug": "gateway-caf",
      "name": "Gateway Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
