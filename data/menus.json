@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:31:16-08:00",
+ "generated_at": "2026-12-04T23:49:27-08:00",
  "dates": [
   {
    "date": "20261203",
@@ -8979,7 +8979,7 @@
     {
      "slug": "caf-3",
      "name": "Café 3",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -10240,9 +10240,10 @@
            ]
           },
           {
-           "name": "Garlic Toast",
+           "name": "Hawaiian Dinner Roll",
            "tags": [
             "milk",
+            "egg",
             "wheat",
             "soybeans",
             "gluten",
@@ -10251,6 +10252,7 @@
            ],
            "icons": [
             "Milk",
+            "Egg",
             "Wheat",
             "Soybeans",
             "Gluten",
@@ -10271,16 +10273,6 @@
            ],
            "icons": [
             "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Plant Based Cheese Sauce",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
             "Low Carbon Footprint"
            ]
           },
@@ -10323,6 +10315,16 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Shredded Vegan Cheese",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
@@ -10340,7 +10342,7 @@
            ]
           },
           {
-           "name": "Broccoli Cheddar Soup",
+           "name": "Tomato Bisque Soup",
            "tags": [
             "milk",
             "vegetarian-option",
@@ -10350,7 +10352,7 @@
             "Milk",
             "Vegetarian Option",
             "Halal",
-            "Medium Carbon Footprint"
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -10746,7 +10748,7 @@
     {
      "slug": "clark-kerr",
      "name": "Clark Kerr",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -12190,7 +12192,7 @@
            ]
           },
           {
-           "name": "Cauliflower Masala Soup",
+           "name": "Tuscan Mushroom Bean Soup",
            "tags": [
             "vegan-option"
            ],
@@ -12634,7 +12636,7 @@
     {
      "slug": "crossroads",
      "name": "Crossroads",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 4:00 p.m.",
@@ -13890,22 +13892,20 @@
            ]
           },
           {
-           "name": "Garlic Toast",
+           "name": "Dinner Rolls",
            "tags": [
             "milk",
+            "egg",
             "wheat",
-            "soybeans",
             "gluten",
-            "vegetarian-option",
-            "halal"
+            "vegetarian-option"
            ],
            "icons": [
             "Milk",
+            "Egg",
             "Wheat",
-            "Soybeans",
             "Gluten",
             "Vegetarian Option",
-            "Halal",
             "Low Carbon Footprint"
            ]
           }
@@ -13977,7 +13977,7 @@
            ]
           },
           {
-           "name": "Kimchi Chicken Potsticker",
+           "name": "Chicken Potsticker",
            "tags": [
             "wheat",
             "soybeans",
@@ -13989,75 +13989,6 @@
             "Soybeans",
             "Gluten",
             "Sesame",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Grill",
-         "items": [
-          {
-           "name": "PoBoy Tempura Cauliflower Sandwich",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "PoBoy Catfish Sandwich",
-           "tags": [
-            "egg",
-            "fish",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Egg",
-            "Fish",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Hush Puppies and Remoulade",
-           "tags": [
-            "milk",
-            "egg",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Creole Coleslaw",
-           "tags": [
-            "egg",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Egg",
-            "Vegetarian Option",
             "Low Carbon Footprint"
            ]
           }
@@ -14771,6 +14702,47 @@
            ]
           }
          ]
+        },
+        {
+         "name": "Pizza",
+         "items": [
+          {
+           "name": "Bacon and Kale Pizza",
+           "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "pork"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Pork",
+            "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Cheese Pizza",
+           "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "vegetarian-option"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Vegetarian Option",
+            "Medium Carbon Footprint"
+           ]
+          }
+         ]
         }
        ]
       }
@@ -14779,7 +14751,7 @@
     {
      "slug": "foothill",
      "name": "Foothill",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -16170,7 +16142,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -16908,7 +16880,7 @@
     {
      "slug": "the-golden-bear-caf",
      "name": "The Golden Bear Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:30 a.m. - 10:59 a.m.",
       "11:00 a.m. - 7:00 p.m."
@@ -17423,7 +17395,7 @@
     {
      "slug": "local-x-design",
      "name": "Local x Design",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
@@ -18086,7 +18058,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -18113,7 +18085,7 @@
     {
      "slug": "qualcomm-caf",
      "name": "Qualcomm Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 4:00 p.m."
@@ -18654,7 +18626,7 @@
     {
      "slug": "gateway-caf",
      "name": "Gateway Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
@@ -19241,7 +19213,7 @@
            ]
           },
           {
-           "name": "Halal Beef Sausage Link",
+           "name": "Halal Beef Patty",
            "tags": [
             "soybeans",
             "halal"
@@ -19275,22 +19247,6 @@
             "Gluten",
             "Halal",
             "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Vegan Mac and Cheese Bake",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
            ]
           },
           {
@@ -19387,16 +19343,6 @@
         {
          "name": "Soup",
          "items": [
-          {
-           "name": "Southwestern Corn Chowder",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
           {
            "name": "Fiery Veggie Chili",
            "tags": [
@@ -21740,13 +21686,17 @@
            ]
           },
           {
-           "name": "Chicken Green Chile Chowder",
+           "name": "Grandma Mary's Chicken Soup",
            "tags": [
-            "milk"
+            "egg",
+            "wheat",
+            "gluten"
            ],
            "icons": [
-            "Milk",
-            "High Carbon Footprint"
+            "Egg",
+            "Wheat",
+            "Gluten",
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -22197,18 +22147,6 @@
             "Milk",
             "Egg",
             "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Vegan Hollandaise Sauce",
-           "tags": [
-            "soybeans",
-            "vegan-option"
-           ],
-           "icons": [
-            "Soybeans",
-            "Vegan Option",
             "Low Carbon Footprint"
            ]
           },
