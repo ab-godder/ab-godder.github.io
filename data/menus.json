@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:07:54-08:00",
+ "generated_at": "2026-12-05T23:37:01-08:00",
  "dates": [
   {
    "date": "20261204",
@@ -12548,16 +12548,6 @@
            ]
           },
           {
-           "name": "Tomato Chutney",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Maple Roasted Butternut Squash",
            "tags": [
             "vegan-option"
@@ -12590,6 +12580,16 @@
             "Vegetarian Option",
             "Halal",
             "Kosher",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Long Grain Rice",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -13243,6 +13243,20 @@
         {
          "name": "Center Plate",
          "items": [
+          {
+           "name": "Omelet",
+           "tags": [
+            "milk",
+            "egg",
+            "vegetarian-option"
+           ],
+           "icons": [
+            "Milk",
+            "Egg",
+            "Vegetarian Option",
+            "Low Carbon Footprint"
+           ]
+          },
           {
            "name": "Scrambled Eggs",
            "tags": [
@@ -14172,22 +14186,6 @@
            ]
           },
           {
-           "name": "PoBoy Catfish Sandwich",
-           "tags": [
-            "egg",
-            "fish",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Egg",
-            "Fish",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Creole Coleslaw",
            "tags": [
             "egg",
@@ -14197,6 +14195,24 @@
             "Egg",
             "Vegetarian Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Shrimp PoBoy Sandwich",
+           "tags": [
+            "milk",
+            "egg",
+            "shellfish",
+            "wheat",
+            "gluten"
+           ],
+           "icons": [
+            "Milk",
+            "Egg",
+            "Shellfish",
+            "Wheat",
+            "Gluten",
+            "High Carbon Footprint"
            ]
           }
          ]
@@ -14280,16 +14296,6 @@
            ]
           },
           {
-           "name": "Blacked Eyed Peas Stew",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Hominy",
            "tags": [
             "vegan-option"
@@ -14328,6 +14334,16 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Vegan Wellness Stew",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
@@ -14345,27 +14361,17 @@
            ]
           },
           {
-           "name": "Lobster Bisque",
+           "name": "Tomato Bisque Soup",
            "tags": [
             "milk",
-            "egg",
-            "fish",
-            "shellfish",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "alcohol"
+            "vegetarian-option",
+            "halal"
            ],
            "icons": [
             "Milk",
-            "Egg",
-            "Fish",
-            "Shellfish",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Alcohol",
-            "High Carbon Footprint"
+            "Vegetarian Option",
+            "Halal",
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -15618,6 +15624,20 @@
             "Milk",
             "High Carbon Footprint"
            ]
+          },
+          {
+           "name": "New England Clam Chowder",
+           "tags": [
+            "milk",
+            "shellfish",
+            "halal"
+           ],
+           "icons": [
+            "Milk",
+            "Shellfish",
+            "Halal",
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
@@ -15874,7 +15894,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -56748,728 +56768,6 @@
           },
           {
            "name": "Cilantro",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "slug": "the-eateries-at-student-union",
-     "name": "The Eateries at Student Union",
-     "status": "Now Closed",
-     "hours": [
-      "11:00 a.m. - 6:00 p.m."
-     ],
-     "meals": [
-      {
-       "name": "Fall - Lunch",
-       "categories": [
-        {
-         "name": "Ladle and Leaf - Soup",
-         "items": [
-          {
-           "name": "Grandma Mary's Chicken Soup",
-           "tags": [
-            "egg",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Egg",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Chicken Tortilla Soup",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Turkey and Bean Chili",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "New England Clam Chowder",
-           "tags": [
-            "milk",
-            "shellfish",
-            "halal"
-           ],
-           "icons": [
-            "Milk",
-            "Shellfish",
-            "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Minestrone Soup",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Chicken Hot and Sour Soup",
-           "tags": [
-            "sesame"
-           ],
-           "icons": [
-            "Sesame",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Organic Mac & Cheese Soup",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Tomato Bisque Soup",
-           "tags": [
-            "milk",
-            "vegetarian-option",
-            "halal"
-           ],
-           "icons": [
-            "Milk",
-            "Vegetarian Option",
-            "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Choice of Cheese Topping",
-           "tags": [
-            "milk",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Ladle and Leaf - Sandwich",
-         "items": [
-          {
-           "name": "Vegan Chicken Salad Sandwich",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Turkey Pesto Sandwich",
-           "tags": [
-            "milk",
-            "egg",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Ladle and Leaf - Salad",
-         "items": [
-          {
-           "name": "Asian Chicken Salad",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "sesame"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Sesame",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Asian Chicken Salad",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "sesame"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Sesame",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Asian Tofu Salad",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "sesame",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Sesame",
-            "Vegan Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Asian Tofu Salad",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "sesame",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Sesame",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Cabo Chicken Salad",
-           "tags": [],
-           "icons": [
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Cabo Chicken Salad",
-           "tags": [],
-           "icons": [
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Brussels Caesar Salad",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Brussels Caesar  Salad",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Chicken Caesar Salad",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Chicken Caesar Salad",
-           "tags": [
-            "milk",
-            "wheat",
-            "gluten"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Chipotle Chicken Salad",
-           "tags": [
-            "milk",
-            "egg"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Half Chicken Chipotle Salad",
-           "tags": [
-            "milk",
-            "egg"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Medium Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Ladle and Leaf - Grain Bowl",
-         "items": [
-          {
-           "name": "Pico Kale Chicken Bowl",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Pico Kale Tofu Bowl",
-           "tags": [
-            "soybeans",
-            "vegan-option"
-           ],
-           "icons": [
-            "Soybeans",
-            "Vegan Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Avocado Quinoa Chicken Bowl",
-           "tags": [
-            "milk"
-           ],
-           "icons": [
-            "Milk",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Avocado Tofu Quinoa Bowl",
-           "tags": [
-            "milk",
-            "soybeans",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Soybeans",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Monsoon Katora Bowl Grain",
-         "items": [
-          {
-           "name": "Basmati Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Ancient Grains Blend",
-           "tags": [
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Monsoon Katora Bowl Entree",
-         "items": [
-          {
-           "name": "Chicken Tikka Masala",
-           "tags": [
-            "milk"
-           ],
-           "icons": [
-            "Milk",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Palak Paneer",
-           "tags": [
-            "milk",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Cauliflower Coconut Curry",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Monsoon Katora Bowl Side",
-         "items": [
-          {
-           "name": "Aloo Chole",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Tarka Dal",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Naan Bread",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option",
-            "kosher"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Kosher",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Samosa",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Monsoon Katora Bowl Toppings",
-         "items": [
-          {
-           "name": "Kachumber Salad",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Cilantro Chutney",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Tamarind Chutney",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Tomato Chutney",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Monsoon A La Carte",
-         "items": [
-          {
-           "name": "Chaat Samosa",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Almare Gelato",
-         "items": [
-          {
-           "name": "Cappuccino Chip Gelato",
-           "tags": [
-            "milk",
-            "egg",
-            "soybeans",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Soybeans",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Green Tea Gelato",
-           "tags": [
-            "milk",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Mint Chip Gelato",
-           "tags": [
-            "milk",
-            "soybeans",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Soybeans",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Oreo Gelato",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Pistachio Gelato",
-           "tags": [
-            "milk",
-            "tree-nuts",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Tree Nuts",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Rose Gelato",
-           "tags": [
-            "milk",
-            "alcohol",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Alcohol",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Stracciatella Gelato",
-           "tags": [
-            "milk",
-            "soybeans",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Soybeans",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Toasted Almond Caramelized Fig Gelato",
-           "tags": [
-            "milk",
-            "egg",
-            "tree-nuts",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Tree Nuts",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Ube Gelato",
-           "tags": [
-            "milk",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Vegetarian Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Mango Sorbet",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Strawberry Sorbet",
            "tags": [
             "vegan-option"
            ],
