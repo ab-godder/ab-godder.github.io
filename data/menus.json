@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:01:41-08:00",
+ "generated_at": "2026-12-05T16:07:54-08:00",
  "dates": [
   {
    "date": "20261204",
@@ -10201,7 +10201,7 @@
            ]
           },
           {
-           "name": "Mexican Rice",
+           "name": "Medium Grain Rice",
            "tags": [
             "vegan-option"
            ],
@@ -10339,7 +10339,7 @@
            ]
           },
           {
-           "name": "Sauteed Green Beans",
+           "name": "Steamed Broccoli and Cauliflower",
            "tags": [
             "vegan-option"
            ],
@@ -10349,16 +10349,24 @@
            ]
           },
           {
-           "name": "Assorted Dinner Rolls",
+           "name": "Hawaiian Dinner Roll",
            "tags": [
+            "milk",
+            "egg",
             "wheat",
+            "soybeans",
             "gluten",
-            "vegan-option"
+            "vegetarian-option",
+            "halal"
            ],
            "icons": [
+            "Milk",
+            "Egg",
             "Wheat",
+            "Soybeans",
             "Gluten",
-            "Vegan Option",
+            "Vegetarian Option",
+            "Halal",
             "Low Carbon Footprint"
            ]
           }
@@ -10374,7 +10382,7 @@
            ],
            "icons": [
             "Halal",
-            "High Carbon Footprint"
+            "Low Carbon Footprint"
            ]
           },
           {
@@ -10433,7 +10441,17 @@
          "name": "Soup",
          "items": [
           {
-           "name": "Fiery Veggie Chili",
+           "name": "Southwestern Corn Chowder",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Native Three Sisters Bean Soup",
            "tags": [
             "vegan-option"
            ],
@@ -11293,16 +11311,24 @@
            ]
           },
           {
-           "name": "Assorted Dinner Rolls",
+           "name": "Hawaiian Dinner Roll",
            "tags": [
+            "milk",
+            "egg",
             "wheat",
+            "soybeans",
             "gluten",
-            "vegan-option"
+            "vegetarian-option",
+            "halal"
            ],
            "icons": [
+            "Milk",
+            "Egg",
             "Wheat",
+            "Soybeans",
             "Gluten",
-            "Vegan Option",
+            "Vegetarian Option",
+            "Halal",
             "Low Carbon Footprint"
            ]
           }
@@ -11342,16 +11368,6 @@
            ]
           },
           {
-           "name": "Steamed Broccoli and Cauliflower",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Navy Beans",
            "tags": [
             "vegan-option"
@@ -11363,6 +11379,16 @@
           },
           {
            "name": "Sauteed Mushroom",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Roasted Vegetables",
            "tags": [
             "vegan-option"
            ],
@@ -12532,16 +12558,6 @@
            ]
           },
           {
-           "name": "Saffron Coriander Pilaf Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Maple Roasted Butternut Squash",
            "tags": [
             "vegan-option"
@@ -12559,6 +12575,22 @@
            "icons": [
             "Vegan Option",
             "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Mashed Yukon Potato",
+           "tags": [
+            "milk",
+            "vegetarian-option",
+            "halal",
+            "kosher"
+           ],
+           "icons": [
+            "Milk",
+            "Vegetarian Option",
+            "Halal",
+            "Kosher",
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -13212,21 +13244,19 @@
          "name": "Center Plate",
          "items": [
           {
-           "name": "Frittata",
+           "name": "Scrambled Eggs",
            "tags": [
-            "milk",
             "egg",
             "vegetarian-option"
            ],
            "icons": [
-            "Milk",
             "Egg",
             "Vegetarian Option",
-            "Low Carbon Footprint"
+            "Medium Carbon Footprint"
            ]
           },
           {
-           "name": "Omelet",
+           "name": "Frittata",
            "tags": [
             "milk",
             "egg",
@@ -13260,13 +13290,6 @@
            ]
           },
           {
-           "name": "Turkey Sausage Link",
-           "tags": [],
-           "icons": [
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Mexican Fries",
            "tags": [
             "vegan-option"
@@ -13289,6 +13312,16 @@
             "Soybeans",
             "Gluten",
             "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Turkey Sausage Patty",
+           "tags": [
+            "soybeans"
+           ],
+           "icons": [
+            "Soybeans",
             "Low Carbon Footprint"
            ]
           }
@@ -14120,6 +14153,55 @@
          ]
         },
         {
+         "name": "Grill",
+         "items": [
+          {
+           "name": "PoBoy Tempura Cauliflower Sandwich",
+           "tags": [
+            "milk",
+            "wheat",
+            "gluten",
+            "vegetarian-option"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Gluten",
+            "Vegetarian Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "PoBoy Catfish Sandwich",
+           "tags": [
+            "egg",
+            "fish",
+            "wheat",
+            "gluten"
+           ],
+           "icons": [
+            "Egg",
+            "Fish",
+            "Wheat",
+            "Gluten",
+            "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Creole Coleslaw",
+           "tags": [
+            "egg",
+            "vegetarian-option"
+           ],
+           "icons": [
+            "Egg",
+            "Vegetarian Option",
+            "Low Carbon Footprint"
+           ]
+          }
+         ]
+        },
+        {
          "name": "Pasta",
          "items": [
           {
@@ -14827,47 +14909,6 @@
             "Vegetarian Option",
             "Kosher",
             "Low Carbon Footprint"
-           ]
-          }
-         ]
-        },
-        {
-         "name": "Pizza",
-         "items": [
-          {
-           "name": "Cheese Pizza",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Bacon and Kale Pizza",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "pork"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Pork",
-            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -15646,6 +15687,33 @@
          ]
         },
         {
+         "name": "While It Last Chef's Table",
+         "items": [
+          {
+           "name": "Poached, Chilled Salmon",
+           "tags": [
+            "fish",
+            "alcohol"
+           ],
+           "icons": [
+            "Fish",
+            "Alcohol",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Roasted Fingerling Potatoes with Artichokes",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          }
+         ]
+        },
+        {
          "name": "Iron &  Ember",
          "items": [
           {
@@ -15690,6 +15758,16 @@
             "Sesame",
             "Vegan Option",
             "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Steak Fries",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
            ]
           }
          ]
