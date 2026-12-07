@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:26:56-08:00",
+ "generated_at": "2026-12-07T14:53:38-08:00",
  "dates": [
   {
    "date": "20261206",
@@ -6104,7 +6104,7 @@
     {
      "slug": "caf-3",
      "name": "Café 3",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -6675,7 +6675,7 @@
            ]
           },
           {
-           "name": "Vegan \"Beef\" Strip Stew",
+           "name": "Gardein Strip Fajitas",
            "tags": [
             "wheat",
             "soybeans",
@@ -6767,58 +6767,6 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
-          },
-          {
-           "name": "Halal Beef Bolognese Sauce",
-           "tags": [
-            "milk",
-            "halal"
-           ],
-           "icons": [
-            "Milk",
-            "Halal",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Lentil Bolognese Sauce",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Nancy Silverton's Sauteed Spinach with Lemon & Garlic",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Garlic Toast",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option",
-            "halal"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Halal",
-            "Low Carbon Footprint"
-           ]
           }
          ]
         },
@@ -6891,7 +6839,7 @@
          "name": "Soup",
          "items": [
           {
-           "name": "Tuscan Mushroom Bean Soup",
+           "name": "Native Three Sisters Bean Soup",
            "tags": [
             "vegan-option"
            ],
@@ -6901,7 +6849,7 @@
            ]
           },
           {
-           "name": "Split Pea Soup",
+           "name": "Bean Chili",
            "tags": [
             "vegan-option"
            ],
@@ -8041,7 +7989,7 @@
     {
      "slug": "clark-kerr",
      "name": "Clark Kerr",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -9068,39 +9016,15 @@
          "name": "Dessert",
          "items": [
           {
-           "name": "German Chocolate Cake",
-           "tags": [
-            "milk",
-            "egg",
-            "tree-nuts",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegetarian-option",
-            "halal"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Tree Nuts",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegetarian Option",
-            "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Boston Cream Pie",
+           "name": "Tuxedo Mousse Cake",
            "tags": [
             "milk",
             "egg",
             "wheat",
             "soybeans",
             "gluten",
-            "vegetarian-option",
-            "halal"
+            "alcohol",
+            "vegetarian-option"
            ],
            "icons": [
             "Milk",
@@ -9108,23 +9032,21 @@
             "Wheat",
             "Soybeans",
             "Gluten",
+            "Alcohol",
             "Vegetarian Option",
-            "Halal",
             "Low Carbon Footprint"
            ]
           },
           {
-           "name": "Vegan Chocolate Chip Cookie",
+           "name": "Apple Pie",
            "tags": [
             "wheat",
-            "soybeans",
             "gluten",
             "vegan-option",
             "halal"
            ],
            "icons": [
             "Wheat",
-            "Soybeans",
             "Gluten",
             "Vegan Option",
             "Halal",
@@ -9854,7 +9776,7 @@
     {
      "slug": "crossroads",
      "name": "Crossroads",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 4:00 p.m.",
@@ -10178,16 +10100,6 @@
            ]
           },
           {
-           "name": "Brown Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Vegetable Eggroll",
            "tags": [
             "wheat",
@@ -10199,6 +10111,16 @@
             "Wheat",
             "Soybeans",
             "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Long Grain Rice",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
             "Vegan Option",
             "Low Carbon Footprint"
            ]
@@ -11925,7 +11847,7 @@
     {
      "slug": "foothill",
      "name": "Foothill",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -13263,7 +13185,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -13985,7 +13907,7 @@
     {
      "slug": "the-golden-bear-caf",
      "name": "The Golden Bear Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:30 a.m. - 10:59 a.m.",
       "11:00 a.m. - 7:00 p.m."
@@ -14500,7 +14422,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -14527,7 +14449,7 @@
     {
      "slug": "qualcomm-caf",
      "name": "Qualcomm Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 4:00 p.m."
@@ -15068,7 +14990,7 @@
     {
      "slug": "gateway-caf",
      "name": "Gateway Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
