@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:53:30-08:00",
+ "generated_at": "2026-12-06T16:14:54-08:00",
  "dates": [
   {
    "date": "20261205",
@@ -7021,13 +7021,6 @@
          "name": "Kosher Station",
          "items": [
           {
-           "name": "Ancho Lime Chicken",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Spanish Rice & Black Beans",
            "tags": [
             "vegan-option"
@@ -7069,6 +7062,16 @@
             "Gluten",
             "Vegan Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Grilled Cajun Salmon",
+           "tags": [
+            "fish"
+           ],
+           "icons": [
+            "Fish",
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -9083,24 +9086,6 @@
          "name": "Pizza",
          "items": [
           {
-           "name": "Ham and Artichoke Pizza",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "pork"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Pork",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Cheese Pizza",
            "tags": [
             "milk",
@@ -9115,6 +9100,24 @@
             "Soybeans",
             "Gluten",
             "Vegetarian Option",
+            "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Pepperoni Pizza",
+           "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "pork"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Pork",
             "Medium Carbon Footprint"
            ]
           }
@@ -12505,16 +12508,6 @@
          "name": "Allergen Friendly",
          "items": [
           {
-           "name": "Halal Roasted Tri Tip",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Pinto Beans",
            "tags": [
             "vegan-option"
@@ -12562,6 +12555,16 @@
            "icons": [
             "Vegan Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Halal Ground Beef",
+           "tags": [
+            "halal"
+           ],
+           "icons": [
+            "Halal",
+            "Medium Carbon Footprint"
            ]
           }
          ]
