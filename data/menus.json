@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:57:22-08:00",
+ "generated_at": "2026-12-08T15:35:00-08:00",
  "dates": [
   {
    "date": "20261207",
@@ -9967,22 +9967,6 @@
            ]
           },
           {
-           "name": "Lentil Burrito VEGAN",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option",
-            "halal"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Halal",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Roasted Mexican Vegetable Blend",
            "tags": [
             "vegan-option"
@@ -10011,52 +9995,36 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Black Bean & Sweet Potato Taco Filling",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Flour Tortilla",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
         {
          "name": "Kosher Station",
          "items": [
-          {
-           "name": "Classic Eggplant Squash Ratatouille",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Wild Pilaf Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Vegan Creole Potato Salad",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Roasted Carrots",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
           {
            "name": "Kosher Chicken Fajita",
            "tags": [
@@ -10065,6 +10033,36 @@
            "icons": [
             "Kosher",
             "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Corn Tortilla",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Pinto Beans",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Long Grain Rice",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -13124,7 +13122,7 @@
     {
      "slug": "crossroads",
      "name": "Crossroads",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 4:00 p.m.",
@@ -15147,12 +15145,13 @@
          "name": "Pastry",
          "items": [
           {
-           "name": "Mini Assorted Danish",
+           "name": "Assorted Mini Filled Croissant",
            "tags": [
             "milk",
             "egg",
             "tree-nuts",
             "wheat",
+            "soybeans",
             "gluten",
             "vegetarian-option"
            ],
@@ -15161,6 +15160,7 @@
             "Egg",
             "Tree Nuts",
             "Wheat",
+            "Soybeans",
             "Gluten",
             "Vegetarian Option",
             "Low Carbon Footprint"
@@ -15314,9 +15314,10 @@
            ]
           },
           {
-           "name": "Pancakes",
+           "name": "Halal French Toast",
            "tags": [
             "milk",
+            "egg",
             "wheat",
             "gluten",
             "vegetarian-option",
@@ -15324,6 +15325,7 @@
            ],
            "icons": [
             "Milk",
+            "Egg",
             "Wheat",
             "Gluten",
             "Vegetarian Option",
@@ -16543,7 +16545,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -17265,7 +17267,7 @@
     {
      "slug": "the-golden-bear-caf",
      "name": "The Golden Bear Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:30 a.m. - 10:59 a.m.",
       "11:00 a.m. - 7:00 p.m."
@@ -17780,7 +17782,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -17807,7 +17809,7 @@
     {
      "slug": "qualcomm-caf",
      "name": "Qualcomm Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 4:00 p.m."
@@ -18348,7 +18350,7 @@
     {
      "slug": "gateway-caf",
      "name": "Gateway Café",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
