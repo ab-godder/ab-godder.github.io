@@ -237,69 +237,6 @@ a { color: var(--accent); }
   #search { padding-right: 56px; }
 }
 
-.filters-aside {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 14px 16px 16px;
-}
-
-.filters-aside-title {
-  margin: 0 0 10px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-}
-
-.filter-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.filter-row-exclude {
-  margin-top: 16px;
-  padding-top: 14px;
-  border-top: 1px dashed var(--border);
-}
-
-.chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  border: 1px solid var(--border);
-  background: var(--surface-2);
-  color: var(--text-muted);
-  padding: 5px 11px;
-  border-radius: 999px;
-  font-size: 0.74rem;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.chip .mark { font-size: 0.72em; line-height: 1; }
-.chip.include.active {
-  background: color-mix(in srgb, var(--open) 18%, var(--surface));
-  border-color: var(--open);
-  color: var(--open);
-}
-.chip.include.active .mark { color: var(--open); }
-.chip.exclude.active {
-  background: color-mix(in srgb, var(--danger) 15%, var(--surface));
-  border-color: var(--danger);
-  color: var(--danger);
-}
-.chip.exclude.active .mark { color: var(--danger); }
-
-@media (min-width: 900px) {
-  .page { grid-template-columns: 1fr 210px; }
-  .filters-aside { position: sticky; top: 84px; }
-  .filter-row { flex-direction: column; align-items: flex-start; }
-  .chip { width: 100%; text-align: left; }
-}
-
 .empty-state {
   text-align: center;
   color: var(--text-muted);
@@ -406,6 +343,31 @@ a { color: var(--accent); }
 .category .item-row:first-of-type { border-top: none; }
 
 .item-name { font-size: 0.92rem; }
+
+.highlights {
+  margin: 0 -10px 16px;
+  padding: 10px 10px 4px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent-2) 16%, transparent);
+}
+.highlights .category-name { color: color-mix(in srgb, var(--accent-2) 55%, var(--text)); }
+.highlights .item-row { border-top-color: color-mix(in srgb, var(--accent-2) 30%, transparent); }
+.item-row.highlight .item-name { font-weight: 700; }
+
+.everyday {
+  margin-top: 12px;
+  border-top: 1px dashed var(--border);
+  padding-top: 8px;
+}
+.everyday summary {
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.everyday .category { margin-top: 6px; }
+.everyday .category-name:empty { display: none; }
+.everyday .item-name { color: var(--text-muted); }
 
 .badges { display: flex; gap: 4px; flex: none; flex-wrap: wrap; justify-content: flex-end; }
 

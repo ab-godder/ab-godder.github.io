@@ -1,7 +1,6 @@
 (function () {
   "use strict";
 
-  var ALLERGENS = ["Milk", "Egg", "Shellfish", "Fish", "Tree Nuts", "Wheat", "Peanuts", "Sesame", "Soybeans", "Gluten", "Pork", "Alcohol"];
   var DIET = ["Vegan Option", "Vegetarian Option", "Halal", "Kosher"];
   var BADGE_ABBR = {
     "Milk": "Milk", "Egg": "Egg", "Shellfish": "Shell", "Fish": "Fish", "Tree Nuts": "TreeNut",
@@ -11,20 +10,25 @@
   };
   var CO2_CLASS = { "Low Carbon Footprint": "low", "Medium Carbon Footprint": "med", "High Carbon Footprint": "high" };
 
+  // Dishes worth calling out. Edit this list to taste.
+  var HIGHLIGHT = /\b(brisket|tri[- ]?tip|pizza|burgers?|cheeseburgers?|pulled pork|carnitas|carne asada|al pastor|birria|ribs|short rib|wings|fried chicken|chicken tenders|chicken and waffles|cheesesteak|orange chicken|bulgogi|katsu|lasagna|mac (?:&|and) cheese|steak)\b/i;
+  var NOT_HIGHLIGHT = /\b(tofu|lentil|sauce|soup|fries|chips|gardein)\b/i;
+  // Bars that are the same every day, regardless of how often the feed lists them.
+  var STAPLE_CATEGORY = /salad bar|deli bar|soft serve|fresh fruit|condiment|spreads|cereal|yogurt|bread/i;
+  // An item on at least this share of a location's meals in the data window is a staple.
+  var STAPLE_SHARE = 0.5;
+
   var state = {
     data: null,
     date: null,
     search: "",
     searchAllDays: false,
-    include: new Set(),
-    exclude: new Set(),
-    activeMeal: {} // locationSlug -> meal index
+    staples: {}, // locationSlug -> Set of item names
+    activeMeal: {} // "date|locationSlug" -> meal index the user picked
   };
 
   var els = {
     dateTabs: document.getElementById("date-tabs"),
-    filterRowInclude: document.getElementById("filter-row-include"),
-    filterRowExclude: document.getElementById("filter-row-exclude"),
     locations: document.getElementById("locations"),
     emptyState: document.getElementById("empty-state"),
     search: document.getElementById("search"),
@@ -40,19 +44,13 @@
       var raw = localStorage.getItem("bdm-prefs");
       if (!raw) return;
       var p = JSON.parse(raw);
-      if (p.include) state.include = new Set(p.include);
-      if (p.exclude) state.exclude = new Set(p.exclude);
       if (typeof p.searchAllDays === "boolean") state.searchAllDays = p.searchAllDays;
     } catch (e) { /* ignore */ }
   }
 
   function savePrefs() {
     try {
-      localStorage.setItem("bdm-prefs", JSON.stringify({
-        include: Array.from(state.include),
-        exclude: Array.from(state.exclude),
-        searchAllDays: state.searchAllDays
-      }));
+      localStorage.setItem("bdm-prefs", JSON.stringify({ searchAllDays: state.searchAllDays }));
     } catch (e) { /* ignore */ }
   }
 
@@ -144,19 +142,82 @@
     return h * 60 + parseInt(m[2], 10);
   }
 
+  function parseRange(h) {
+    var parts = h.split(/\s+-\s+/);
+    var start = parseClock(parts[0] || ""), end = parseClock(parts[1] || "");
+    return start === null || end === null ? null : { start: start, end: end };
+  }
+
+  function inRange(r, minutes) {
+    return r.end > r.start ? minutes >= r.start && minutes < r.end
+                           : minutes >= r.start || minutes < r.end;
+  }
+
   // Open/closed from the posted hours, since the scraped status is a snapshot.
   function liveStatus(loc, dateStr) {
     if (!loc.hours.length) return "Closed";
     var now = pacificNow();
     if (dateStr !== now.date) return "";
     var open = loc.hours.some(function (h) {
-      var range = h.split(/\s+-\s+/);
-      var start = parseClock(range[0] || ""), end = parseClock(range[1] || "");
-      if (start === null || end === null) return false;
-      return end > start ? now.minutes >= start && now.minutes < end
-                         : now.minutes >= start || now.minutes < end;
+      var r = parseRange(h);
+      return r && inRange(r, now.minutes);
     });
     return open ? "Now Open" : "Now Closed";
+  }
+
+  // Fallback windows for when a location's hours don't line up one-to-one with its meals.
+  var MEAL_WINDOWS = [
+    [/breakfast/i, { start: 7 * 60, end: 10 * 60 + 30 }],
+    [/brunch/i, { start: 10 * 60, end: 15 * 60 }],
+    [/lunch/i, { start: 11 * 60, end: 16 * 60 }],
+    [/dinner/i, { start: 16 * 60, end: 21 * 60 }]
+  ];
+
+  function mealWindow(loc, idx) {
+    if (loc.hours.length === loc.meals.length) {
+      var r = parseRange(loc.hours[idx]);
+      if (r) return r;
+    }
+    var hit = MEAL_WINDOWS.find(function (w) { return w[0].test(loc.meals[idx].name); });
+    return hit ? hit[1] : null;
+  }
+
+  // The meal being served now, else the next one up, else the last of the day.
+  function currentMealIndex(loc) {
+    var minutes = pacificNow().minutes;
+    var windows = loc.meals.map(function (m, i) { return mealWindow(loc, i); });
+    var serving = windows.findIndex(function (w) { return w && inRange(w, minutes); });
+    if (serving !== -1) return serving;
+    var next = windows.findIndex(function (w) { return w && w.start > minutes; });
+    return next !== -1 ? next : loc.meals.length - 1;
+  }
+
+  function computeStaples(data) {
+    var slots = {}, seen = {};
+    Object.keys(data.by_date).forEach(function (dateStr) {
+      data.by_date[dateStr].locations.forEach(function (loc) {
+        loc.meals.forEach(function (meal) {
+          slots[loc.slug] = (slots[loc.slug] || 0) + 1;
+          var counts = seen[loc.slug] = seen[loc.slug] || {};
+          var names = new Set();
+          meal.categories.forEach(function (cat) {
+            cat.items.forEach(function (item) { names.add(item.name); });
+          });
+          names.forEach(function (n) { counts[n] = (counts[n] || 0) + 1; });
+        });
+      });
+    });
+    var staples = {};
+    Object.keys(seen).forEach(function (slug) {
+      staples[slug] = new Set(Object.keys(seen[slug]).filter(function (n) {
+        return seen[slug][n] / slots[slug] >= STAPLE_SHARE;
+      }));
+    });
+    return staples;
+  }
+
+  function isHighlight(item) {
+    return HIGHLIGHT.test(item.name) && !NOT_HIGHLIGHT.test(item.name);
   }
 
   function renderDateTabs() {
@@ -174,51 +235,11 @@
     });
   }
 
-  function makeChip(label, group) {
-    var chip = document.createElement("button");
-    chip.type = "button";
-    var set = group === "include" ? state.include : state.exclude;
-    var active = set.has(label);
-    chip.className = "chip " + group + (active ? " active" : "");
-    chip.title = group === "include" ? "Show only dishes with " + label : "Hide dishes with " + label;
-
-    if (active) {
-      var mark = document.createElement("span");
-      mark.className = "mark";
-      mark.textContent = group === "include" ? "✓" : "✕";
-      chip.appendChild(mark);
-    }
-    chip.appendChild(document.createTextNode(label.replace(" Option", "")));
-
-    chip.addEventListener("click", function () {
-      if (active) set.delete(label); else set.add(label);
-      savePrefs();
-      renderFilterRow();
-      renderLocations();
-    });
-    return chip;
-  }
-
-  function renderFilterRow() {
-    els.filterRowInclude.innerHTML = "";
-    els.filterRowExclude.innerHTML = "";
-    DIET.forEach(function (label) { els.filterRowInclude.appendChild(makeChip(label, "include")); });
-    ALLERGENS.forEach(function (label) { els.filterRowExclude.appendChild(makeChip(label, "exclude")); });
-  }
-
   function itemVisible(item) {
     var q = state.search.trim().toLowerCase();
     if (q) {
       var hay = (item.name + " " + item.icons.join(" ")).toLowerCase();
       if (hay.indexOf(q) === -1) return false;
-    }
-    if (state.include.size > 0) {
-      var hasInclude = item.icons.some(function (i) { return state.include.has(i); });
-      if (!hasInclude) return false;
-    }
-    if (state.exclude.size > 0) {
-      var hasExclude = item.icons.some(function (i) { return state.exclude.has(i); });
-      if (hasExclude) return false;
     }
     return true;
   }
@@ -238,43 +259,66 @@
     return b;
   }
 
-  function buildMealBody(meal) {
+  function buildItemRow(item, highlight) {
+    var row = document.createElement("div");
+    row.className = "item-row" + (highlight ? " highlight" : "");
+    var name = document.createElement("span");
+    name.className = "item-name";
+    name.textContent = item.name;
+    row.appendChild(name);
+
+    var badges = document.createElement("span");
+    badges.className = "badges";
+    item.icons.forEach(function (icon) { badges.appendChild(badgeFor(icon)); });
+    row.appendChild(badges);
+    return row;
+  }
+
+  function buildCategory(title, items, className, highlight) {
+    var catEl = document.createElement("div");
+    catEl.className = "category" + (className ? " " + className : "");
+    var h = document.createElement("p");
+    h.className = "category-name";
+    h.textContent = title;
+    catEl.appendChild(h);
+    items.forEach(function (item) { catEl.appendChild(buildItemRow(item, highlight)); });
+    return catEl;
+  }
+
+  // Splits a meal into highlights, the rotating menu by category, and the
+  // everyday staples, which stay collapsed unless a search hits them.
+  function buildMealBody(meal, staples) {
     var wrap = document.createElement("div");
     wrap.className = "meal-body";
-    var anyVisible = false;
+    var highlights = [], categories = [], everyday = [], placed = new Set();
 
     meal.categories.forEach(function (cat) {
-      var visibleItems = cat.items.filter(itemVisible);
-      if (visibleItems.length === 0) return;
-      anyVisible = true;
-
-      var catEl = document.createElement("div");
-      catEl.className = "category";
-      var h = document.createElement("p");
-      h.className = "category-name";
-      h.textContent = cat.name;
-      catEl.appendChild(h);
-
-      visibleItems.forEach(function (item) {
-        var row = document.createElement("div");
-        row.className = "item-row";
-        var name = document.createElement("span");
-        name.className = "item-name";
-        name.textContent = item.name;
-        row.appendChild(name);
-
-        var badges = document.createElement("span");
-        badges.className = "badges";
-        item.icons.forEach(function (icon) { badges.appendChild(badgeFor(icon)); });
-        row.appendChild(badges);
-
-        catEl.appendChild(row);
+      var rest = [];
+      cat.items.filter(itemVisible).forEach(function (item) {
+        if (placed.has(item.name)) return;
+        placed.add(item.name);
+        if (isHighlight(item)) highlights.push(item);
+        else if (staples.has(item.name) || STAPLE_CATEGORY.test(cat.name)) everyday.push(item);
+        else rest.push(item);
       });
-
-      wrap.appendChild(catEl);
+      if (rest.length) categories.push({ name: cat.name, items: rest });
     });
 
-    return { el: wrap, anyVisible: anyVisible };
+    if (highlights.length) wrap.appendChild(buildCategory("★ Highlights", highlights, "highlights", true));
+    categories.forEach(function (cat) { wrap.appendChild(buildCategory(cat.name, cat.items)); });
+
+    if (everyday.length) {
+      var details = document.createElement("details");
+      details.className = "everyday";
+      details.open = !!state.search.trim();
+      var summary = document.createElement("summary");
+      summary.textContent = "Everyday items (" + everyday.length + ")";
+      details.appendChild(summary);
+      details.appendChild(buildCategory("", everyday));
+      wrap.appendChild(details);
+    }
+
+    return { el: wrap, anyVisible: placed.size > 0 };
   }
 
   function buildLocationCard(loc, dateStr) {
@@ -317,15 +361,16 @@
       return { el: card, anyVisible: true };
     }
 
-    var activeIdx = state.activeMeal[loc.slug] || 0;
-    if (activeIdx >= loc.meals.length) activeIdx = 0;
+    var pickKey = dateStr + "|" + loc.slug;
+    var activeIdx = state.activeMeal[pickKey];
+    if (activeIdx === undefined || activeIdx >= loc.meals.length) activeIdx = currentMealIndex(loc);
 
-    var bodies = loc.meals.map(buildMealBody);
-    var hasFilters = !!(state.search.trim() || state.include.size || state.exclude.size);
+    var staples = state.staples[loc.slug] || new Set();
+    var bodies = loc.meals.map(function (meal) { return buildMealBody(meal, staples); });
+    var hasFilters = !!state.search.trim();
 
-    // If a search/filter is active but the manually-selected tab has no
-    // matches, jump to the first tab that does (without overwriting the
-    // user's actual tab preference, so it reverts once filters clear).
+    // If a search is active but the selected tab has no matches, jump to the
+    // first tab that does, without overwriting the user's pick.
     var displayIdx = activeIdx;
     if (hasFilters && !bodies[displayIdx].anyVisible) {
       var matchIdx = bodies.findIndex(function (b) { return b.anyVisible; });
@@ -341,9 +386,9 @@
         var t = document.createElement("button");
         t.type = "button";
         t.className = "meal-tab" + (idx === displayIdx ? " active" : "");
-        t.textContent = meal.name.replace(/^Fall - /, "");
+        t.textContent = meal.name.replace(/^\w+ - /, "");
         t.addEventListener("click", function () {
-          state.activeMeal[loc.slug] = idx;
+          state.activeMeal[pickKey] = idx;
           render();
         });
         tabs.appendChild(t);
@@ -427,7 +472,9 @@
         var prevToday = loadedDay;
         var today = relabelDates(data);
         state.data = data;
+        state.staples = computeStaples(data);
         loadedDay = today;
+        if (prevToday !== today) state.activeMeal = {};
         loadedAt = Date.now();
         // Keep the user's picked date across refreshes, unless the day rolled over.
         var keep = state.date && prevToday === today &&
@@ -444,7 +491,6 @@
   }
 
   loadPrefs();
-  renderFilterRow();
   els.searchAllDays.checked = state.searchAllDays;
 
   // Tabs left open (or restored from the background) pick up new data and
