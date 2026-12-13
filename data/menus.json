@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:16:48-08:00",
+ "generated_at": "2026-12-12T23:37:34-08:00",
  "dates": [
   {
    "date": "20261211",
@@ -10053,7 +10053,7 @@
          "name": "Soup",
          "items": [
           {
-           "name": "Fiery Veggie Chili",
+           "name": "Southwestern Corn Chowder",
            "tags": [
             "vegan-option"
            ],
@@ -10063,7 +10063,7 @@
            ]
           },
           {
-           "name": "Southwestern Corn Chowder",
+           "name": "Split Pea Soup",
            "tags": [
             "vegan-option"
            ],
@@ -10958,22 +10958,6 @@
            ]
           },
           {
-           "name": "Vegan Mac and Cheese Bake",
-           "tags": [
-            "wheat",
-            "soybeans",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Sauteed Green Beans",
            "tags": [
             "vegan-option"
@@ -10985,6 +10969,30 @@
           },
           {
            "name": "Assorted Dinner Rolls",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Marinara Sauce",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Penne Pasta",
            "tags": [
             "wheat",
             "gluten",
@@ -11055,7 +11063,7 @@
            ]
           },
           {
-           "name": "Root Vegetables",
+           "name": "Roasted Vegetables",
            "tags": [
             "vegan-option"
            ],
@@ -11080,7 +11088,7 @@
            ]
           },
           {
-           "name": "Fiery Veggie Chili",
+           "name": "Split Pea Soup",
            "tags": [
             "vegan-option"
            ],
@@ -12172,17 +12180,15 @@
            ]
           },
           {
-           "name": "Vegan Midnight Cookie",
+           "name": "Vegan Oatmeal Raisin Cookie",
            "tags": [
             "wheat",
-            "soybeans",
             "gluten",
             "vegan-option",
             "halal"
            ],
            "icons": [
             "Wheat",
-            "Soybeans",
             "Gluten",
             "Vegan Option",
             "Halal",
@@ -12250,9 +12256,12 @@
            ]
           },
           {
-           "name": "Sauteed Spinach and Tomato",
-           "tags": [],
+           "name": "Braised Collard Greens",
+           "tags": [
+            "vegan-option"
+           ],
            "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -12785,17 +12794,15 @@
            ]
           },
           {
-           "name": "Vegan Midnight Cookie",
+           "name": "Vegan Oatmeal Raisin Cookie",
            "tags": [
             "wheat",
-            "soybeans",
             "gluten",
             "vegan-option",
             "halal"
            ],
            "icons": [
             "Wheat",
-            "Soybeans",
             "Gluten",
             "Vegan Option",
             "Halal",
@@ -12886,14 +12893,17 @@
            ]
           },
           {
-           "name": "Turkey Sausage Link",
-           "tags": [],
+           "name": "Pork Sausage Patty",
+           "tags": [
+            "pork"
+           ],
            "icons": [
-            "Low Carbon Footprint"
+            "Pork",
+            "Medium Carbon Footprint"
            ]
           },
           {
-           "name": "Fried Tater Tots",
+           "name": "Fried Potato Cubes",
            "tags": [
             "vegan-option"
            ],
@@ -12996,6 +13006,41 @@
             "vegan-option"
            ],
            "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "While It Last Center Plate",
+         "items": [
+          {
+           "name": "Beef Meatball Marinara",
+           "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Farfalle Pasta",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
             "Vegan Option",
             "Low Carbon Footprint"
            ]
@@ -13845,20 +13890,6 @@
          "name": "Pasta",
          "items": [
           {
-           "name": "Rigatoni Pasta",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Marinara Sauce",
            "tags": [
             "vegan-option"
@@ -13891,7 +13922,21 @@
            ]
           },
           {
-           "name": "Assorted Dinner Rolls",
+           "name": "Bread Stick Focaccia",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Farfalle Pasta",
            "tags": [
             "wheat",
             "gluten",
@@ -13975,27 +14020,17 @@
            ]
           },
           {
-           "name": "Lobster Bisque",
+           "name": "Grandma Mary's Chicken Soup",
            "tags": [
-            "milk",
             "egg",
-            "fish",
-            "shellfish",
             "wheat",
-            "soybeans",
-            "gluten",
-            "alcohol"
+            "gluten"
            ],
            "icons": [
-            "Milk",
             "Egg",
-            "Fish",
-            "Shellfish",
             "Wheat",
-            "Soybeans",
             "Gluten",
-            "Alcohol",
-            "High Carbon Footprint"
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -14944,7 +14979,7 @@
            ]
           },
           {
-           "name": "Pepperoni Pizza",
+           "name": "Sausage Pizza",
            "tags": [
             "milk",
             "wheat",
@@ -15538,7 +15573,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -18047,40 +18082,6 @@
          "name": "Center Plate",
          "items": [
           {
-           "name": "Rockfish with Pineapple Habanero Salsa",
-           "tags": [
-            "fish",
-            "halal"
-           ],
-           "icons": [
-            "Fish",
-            "Halal",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Grilled Paprika Tofu",
-           "tags": [
-            "soybeans",
-            "vegan-option"
-           ],
-           "icons": [
-            "Soybeans",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Coconut Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Caribbean Vegetable Blend",
            "tags": [
             "vegan-option"
@@ -18091,22 +18092,23 @@
            ]
           },
           {
-           "name": "Pineapple Habanero Salsa",
+           "name": "Halal Ginger Steamed Rockfish",
            "tags": [
-            "vegan-option"
+            "fish",
+            "soybeans",
+            "sesame",
+            "halal"
            ],
            "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
+            "Fish",
+            "Soybeans",
+            "Sesame",
+            "Halal",
+            "Medium Carbon Footprint"
            ]
-          }
-         ]
-        },
-        {
-         "name": "Appetizers/Condiments",
-         "items": [
+          },
           {
-           "name": "Yucca Fries",
+           "name": "Basmati Rice",
            "tags": [
             "vegan-option"
            ],
@@ -18116,14 +18118,34 @@
            ]
           },
           {
-           "name": "Mojo Aioli Sauce",
+           "name": "Tarka Dal",
            "tags": [
-            "egg",
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Palak Paneer",
+           "tags": [
+            "milk",
             "vegetarian-option"
            ],
            "icons": [
-            "Egg",
+            "Milk",
             "Vegetarian Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Aloo Chole",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
