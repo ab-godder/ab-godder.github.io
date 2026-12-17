@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:55:59-08:00",
+ "generated_at": "2026-12-17T14:07:21-08:00",
  "dates": [
   {
    "date": "20261216",
@@ -10825,16 +10825,6 @@
          "name": "Allergen Friendly",
          "items": [
           {
-           "name": "Halal Ground Beef",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Pinto Beans",
            "tags": [
             "vegan-option",
@@ -14358,27 +14348,7 @@
            ]
           },
           {
-           "name": "Sauteed Mushroom Spinach and Tomatoes",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Grilled Yellow Zucchini",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Topping - Pickled Onions",
            "tags": [
             "vegan-option"
            ],
@@ -14412,36 +14382,48 @@
            ]
           },
           {
-           "name": "Halal Tzatziki Sauce",
+           "name": "Sauteed Kale Onion and Mushroom",
+           "tags": [],
+           "icons": [
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Mediterranean Lemon-Herb Chicken with Potato",
            "tags": [
-            "milk",
-            "vegetarian-option",
             "halal"
            ],
            "icons": [
-            "Milk",
-            "Vegetarian Option",
             "Halal",
-            "Low Carbon Footprint"
+            "Medium Carbon Footprint"
            ]
           },
           {
-           "name": "Harissa Yogurt Sauce",
+           "name": "Hummus",
            "tags": [
-            "milk",
-            "vegetarian-option"
+            "soybeans",
+            "sesame",
+            "soybeans",
+            "sesame",
+            "vegan-option",
+            "halal",
+            "kosher",
+            "vegan-option",
+            "halal",
+            "kosher"
            ],
            "icons": [
-            "Milk",
-            "Vegetarian Option",
+            "Soybeans",
+            "Sesame",
+            "Soybeans",
+            "Sesame",
+            "Vegan Option",
+            "Halal",
+            "Kosher",
+            "Vegan Option",
+            "Halal",
+            "Kosher",
             "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Mediterranean-style Roasted Chicken",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -14563,16 +14545,6 @@
            ]
           },
           {
-           "name": "Lentil Bolognese Sauce",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Steamed Green Beans",
            "tags": [
             "vegan-option"
@@ -14595,6 +14567,16 @@
             "Gluten",
             "Vegan Option",
             "Kosher",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Marinara Sauce",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -14654,7 +14636,7 @@
            ]
           },
           {
-           "name": "Steamed Broccoli",
+           "name": "Fresh Broccoli Florets",
            "tags": [
             "vegan-option"
            ],
@@ -14679,13 +14661,47 @@
            ]
           },
           {
-           "name": "Bean Chili",
+           "name": "Tuscan Mushroom Bean Soup",
            "tags": [
+            "wheat",
+            "soybeans",
+            "gluten",
             "vegan-option"
            ],
            "icons": [
+            "Wheat",
+            "Soybeans",
+            "Gluten",
             "Vegan Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Pepperoni Pizza",
+           "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "pork",
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "pork"
+           ],
+           "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Pork",
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Pork",
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -15149,6 +15165,11 @@
            "tags": [
             "soybeans",
             "sesame",
+            "soybeans",
+            "sesame",
+            "vegan-option",
+            "halal",
+            "kosher",
             "vegan-option",
             "halal",
             "kosher"
@@ -15156,6 +15177,11 @@
            "icons": [
             "Soybeans",
             "Sesame",
+            "Soybeans",
+            "Sesame",
+            "Vegan Option",
+            "Halal",
+            "Kosher",
             "Vegan Option",
             "Halal",
             "Kosher",
@@ -15251,7 +15277,7 @@
          "name": "Pizza",
          "items": [
           {
-           "name": "Broccolini and Chili Pizza",
+           "name": "Cheese Pizza",
            "tags": [
             "milk",
             "wheat",
@@ -15269,8 +15295,13 @@
            ]
           },
           {
-           "name": "Hawaiian Pizza",
+           "name": "Pepperoni Pizza",
            "tags": [
+            "milk",
+            "wheat",
+            "soybeans",
+            "gluten",
+            "pork",
             "milk",
             "wheat",
             "soybeans",
@@ -15278,6 +15309,11 @@
             "pork"
            ],
            "icons": [
+            "Milk",
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Pork",
             "Milk",
             "Wheat",
             "Soybeans",
@@ -16698,15 +16734,19 @@
          "name": "Deli Bar",
          "items": [
           {
-           "name": "Chicken Salad",
+           "name": "Mediterranean Hummus Salad",
            "tags": [
-            "egg",
-            "halal"
+            "milk",
+            "soybeans",
+            "sesame",
+            "vegetarian-option"
            ],
            "icons": [
-            "Egg",
-            "Halal",
-            "High Carbon Footprint"
+            "Milk",
+            "Soybeans",
+            "Sesame",
+            "Vegetarian Option",
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -17529,7 +17569,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Closed",
+     "status": "Now Open",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -26835,21 +26875,19 @@
          "name": "Chef's Table",
          "items": [
           {
-           "name": "Miso Glazed Cod",
+           "name": "Beef Swedish Meatballs",
            "tags": [
-            "fish",
+            "milk",
             "wheat",
             "soybeans",
-            "gluten",
-            "sesame"
+            "gluten"
            ],
            "icons": [
-            "Fish",
+            "Milk",
             "Wheat",
             "Soybeans",
             "Gluten",
-            "Sesame",
-            "Medium Carbon Footprint"
+            "Low Carbon Footprint"
            ]
           },
           {
@@ -26912,19 +26950,23 @@
          "name": "Iron &  Ember",
          "items": [
           {
-           "name": "BBQ Chicken and Coleslaw Sandwich",
+           "name": "Beef Hot Dog",
            "tags": [
             "wheat",
-            "gluten"
+            "soybeans",
+            "gluten",
+            "sesame"
            ],
            "icons": [
             "Wheat",
+            "Soybeans",
             "Gluten",
-            "Low Carbon Footprint"
+            "Sesame",
+            "Medium Carbon Footprint"
            ]
           },
           {
-           "name": "Gardein BBQ Sandwich",
+           "name": "Vegan Hot Dog",
            "tags": [
             "wheat",
             "soybeans",
