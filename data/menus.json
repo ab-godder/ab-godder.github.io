@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:07:21-08:00",
+ "generated_at": "2026-12-17T21:25:57-08:00",
  "dates": [
   {
    "date": "20261216",
@@ -10100,7 +10100,7 @@
     {
      "slug": "caf-3",
      "name": "Café 3",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -11374,26 +11374,6 @@
            ]
           },
           {
-           "name": "Steamed Carrots and Green Beans",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Steamed Peas",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Mashed Yukon Potato",
            "tags": [
             "milk",
@@ -11406,6 +11386,16 @@
             "Vegetarian Option",
             "Halal",
             "Kosher",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Stir Fried Cabbage",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -11470,20 +11460,6 @@
          "name": "Pasta",
          "items": [
           {
-           "name": "Orechiette Pasta",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Creamy Primavera Sauce",
            "tags": [
             "milk",
@@ -11499,16 +11475,6 @@
           },
           {
            "name": "Vegan Primavera Sauce",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Roasted Carrots",
            "tags": [
             "vegan-option"
            ],
@@ -11538,6 +11504,30 @@
             "Halal",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Roasted Vegetables",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Penne Pasta",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
           }
          ]
         },
@@ -11545,37 +11535,7 @@
          "name": "Allergen Friendly",
          "items": [
           {
-           "name": "Halal Chicken Thigh",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Chickpea Noodle Soup",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Root Vegetables",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Wild Rice",
            "tags": [
             "vegan-option"
            ],
@@ -11595,13 +11555,33 @@
            ]
           },
           {
-           "name": "Roasted Potatoes",
+           "name": "Brown Rice",
            "tags": [
             "vegan-option"
            ],
            "icons": [
             "Vegan Option",
             "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Roasted Sweet Potato",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Halal Beef Fajitas",
+           "tags": [
+            "halal"
+           ],
+           "icons": [
+            "Halal",
+            "High Carbon Footprint"
            ]
           }
          ]
@@ -12026,7 +12006,7 @@
     {
      "slug": "clark-kerr",
      "name": "Clark Kerr",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -13237,7 +13217,21 @@
            ]
           },
           {
-           "name": "Roasted Zucchini Mushroom",
+           "name": "Flour Tortilla",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Braised Collard Greens",
            "tags": [
             "vegan-option"
            ],
@@ -13247,13 +13241,10 @@
            ]
           },
           {
-           "name": "White Corn Tortillas",
-           "tags": [
-            "vegan-option"
-           ],
+           "name": "Grilled Chicken Strip",
+           "tags": [],
            "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -13349,18 +13340,26 @@
          "name": "Griddle/Grill",
          "items": [
           {
-           "name": "Pollock Sandwich",
+           "name": "Housemade Lemon Pepper Potato Chips",
            "tags": [
-            "egg",
-            "fish",
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Chili Cheese Beef Hot Dog",
+           "tags": [
+            "milk",
             "wheat",
             "soybeans",
             "gluten",
             "sesame"
            ],
            "icons": [
-            "Egg",
-            "Fish",
+            "Milk",
             "Wheat",
             "Soybeans",
             "Gluten",
@@ -13369,29 +13368,21 @@
            ]
           },
           {
-           "name": "Caprese Sandwich",
+           "name": "Vegan Chili Hot Dog",
            "tags": [
-            "milk",
             "wheat",
+            "soybeans",
             "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Housemade Lemon Pepper Potato Chips",
-           "tags": [
+            "sesame",
             "vegan-option"
            ],
            "icons": [
+            "Wheat",
+            "Soybeans",
+            "Gluten",
+            "Sesame",
             "Vegan Option",
-            "Low Carbon Footprint"
+            "Medium Carbon Footprint"
            ]
           }
          ]
@@ -13401,16 +13392,6 @@
          "items": [
           {
            "name": "Himalayan Red Rice",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Black Beans",
            "tags": [
             "vegan-option"
            ],
@@ -13447,6 +13428,16 @@
            "icons": [
             "Halal",
             "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Pinto Beans",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
+            "Low Carbon Footprint"
            ]
           }
          ]
@@ -13532,24 +13523,6 @@
            ]
           },
           {
-           "name": "Mac & Cheese with Broccoli",
-           "tags": [
-            "milk",
-            "egg",
-            "wheat",
-            "gluten",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Milk",
-            "Egg",
-            "Wheat",
-            "Gluten",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Cinnamon Glazed Carrots",
            "tags": [
             "soybeans",
@@ -13582,6 +13555,18 @@
             "Halal",
             "Low Carbon Footprint"
            ]
+          },
+          {
+           "name": "Alfredo Sauce",
+           "tags": [
+            "milk",
+            "vegetarian-option"
+           ],
+           "icons": [
+            "Milk",
+            "Vegetarian Option",
+            "Medium Carbon Footprint"
+           ]
           }
          ]
         },
@@ -13589,29 +13574,21 @@
          "name": "Soup",
          "items": [
           {
-           "name": "Broccoli Cheddar Soup",
+           "name": "Chicken Tikka Masala Soup",
            "tags": [
-            "milk",
-            "vegetarian-option",
-            "halal"
+            "milk"
            ],
            "icons": [
             "Milk",
-            "Vegetarian Option",
-            "Halal",
-            "Medium Carbon Footprint"
+            "Low Carbon Footprint"
            ]
           },
           {
-           "name": "Minestrone Soup",
+           "name": "Cauliflower Masala Soup",
            "tags": [
-            "wheat",
-            "gluten",
             "vegan-option"
            ],
            "icons": [
-            "Wheat",
-            "Gluten",
             "Vegan Option",
             "Low Carbon Footprint"
            ]
@@ -13983,7 +13960,7 @@
     {
      "slug": "crossroads",
      "name": "Crossroads",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 4:00 p.m.",
@@ -14382,13 +14359,6 @@
            ]
           },
           {
-           "name": "Sauteed Kale Onion and Mushroom",
-           "tags": [],
-           "icons": [
-            "Low Carbon Footprint"
-           ]
-          },
-          {
            "name": "Mediterranean Lemon-Herb Chicken with Potato",
            "tags": [
             "halal"
@@ -14423,6 +14393,16 @@
             "Vegan Option",
             "Halal",
             "Kosher",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Carrot",
+           "tags": [
+            "vegan-option"
+           ],
+           "icons": [
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -14675,34 +14655,6 @@
             "Vegan Option",
             "Low Carbon Footprint"
            ]
-          },
-          {
-           "name": "Pepperoni Pizza",
-           "tags": [
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "pork",
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "pork"
-           ],
-           "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Pork",
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Pork",
-            "Medium Carbon Footprint"
-           ]
           }
          ]
         },
@@ -15301,19 +15253,9 @@
             "wheat",
             "soybeans",
             "gluten",
-            "pork",
-            "milk",
-            "wheat",
-            "soybeans",
-            "gluten",
             "pork"
            ],
            "icons": [
-            "Milk",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Pork",
             "Milk",
             "Wheat",
             "Soybeans",
@@ -15340,13 +15282,6 @@
            "icons": [
             "Pork",
             "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Herb Roasted Beef Brisket",
-           "tags": [],
-           "icons": [
-            "Medium Carbon Footprint"
            ]
           },
           {
@@ -15415,24 +15350,6 @@
          "name": "Lemongrass",
          "items": [
           {
-           "name": "Black Pepper Beef",
-           "tags": [
-            "shellfish",
-            "wheat",
-            "soybeans",
-            "gluten",
-            "sesame"
-           ],
-           "icons": [
-            "Shellfish",
-            "Wheat",
-            "Soybeans",
-            "Gluten",
-            "Sesame",
-            "High Carbon Footprint"
-           ]
-          },
-          {
            "name": "Sweet & Sour Tofu",
            "tags": [
             "wheat",
@@ -15479,22 +15396,32 @@
            ]
           },
           {
-           "name": "Pork Char Siu Bao",
+           "name": "Thai Basil Salmon",
            "tags": [
-            "shellfish",
+            "fish",
             "wheat",
             "soybeans",
-            "gluten",
-            "sesame",
-            "pork"
+            "gluten"
            ],
            "icons": [
-            "Shellfish",
+            "Fish",
             "Wheat",
             "Soybeans",
             "Gluten",
-            "Sesame",
-            "Pork",
+            "Medium Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Lemongrass Chicken Potsticker",
+           "tags": [
+            "fish",
+            "wheat",
+            "gluten"
+           ],
+           "icons": [
+            "Fish",
+            "Wheat",
+            "Gluten",
             "Low Carbon Footprint"
            ]
           }
@@ -15503,20 +15430,6 @@
         {
          "name": "Pasta",
          "items": [
-          {
-           "name": "Farfalle Pasta",
-           "tags": [
-            "wheat",
-            "gluten",
-            "vegan-option"
-           ],
-           "icons": [
-            "Wheat",
-            "Gluten",
-            "Vegan Option",
-            "Low Carbon Footprint"
-           ]
-          },
           {
            "name": "Beef Bolognese Sauce",
            "tags": [
@@ -15560,6 +15473,20 @@
             "Gluten",
             "Vegan Option",
             "Kosher",
+            "Low Carbon Footprint"
+           ]
+          },
+          {
+           "name": "Rigatoni Pasta",
+           "tags": [
+            "wheat",
+            "gluten",
+            "vegan-option"
+           ],
+           "icons": [
+            "Wheat",
+            "Gluten",
+            "Vegan Option",
             "Low Carbon Footprint"
            ]
           }
@@ -15624,17 +15551,21 @@
          "name": "Soup",
          "items": [
           {
-           "name": "Chicken Tikka Masala Soup",
+           "name": "New England Clam Chowder",
            "tags": [
-            "milk"
+            "milk",
+            "shellfish",
+            "halal"
            ],
            "icons": [
             "Milk",
+            "Shellfish",
+            "Halal",
             "Low Carbon Footprint"
            ]
           },
           {
-           "name": "Bean Chili",
+           "name": "Cauliflower Masala Soup",
            "tags": [
             "vegan-option"
            ],
@@ -16179,15 +16110,15 @@
            ]
           },
           {
-           "name": "Tuxedo Mousse Cake",
+           "name": "Cinnamon Cereal Milk Cake",
            "tags": [
             "milk",
             "egg",
             "wheat",
             "soybeans",
             "gluten",
-            "alcohol",
-            "vegetarian-option"
+            "vegetarian-option",
+            "halal"
            ],
            "icons": [
             "Milk",
@@ -16195,8 +16126,8 @@
             "Wheat",
             "Soybeans",
             "Gluten",
-            "Alcohol",
             "Vegetarian Option",
+            "Halal",
             "Low Carbon Footprint"
            ]
           }
@@ -16250,7 +16181,7 @@
     {
      "slug": "foothill",
      "name": "Foothill",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -17569,7 +17500,7 @@
     {
      "slug": "the-eateries-at-student-union",
      "name": "The Eateries at Student Union",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "11:00 a.m. - 6:00 p.m."
      ],
@@ -18291,7 +18222,7 @@
     {
      "slug": "the-golden-bear-caf",
      "name": "The Golden Bear Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:30 a.m. - 10:59 a.m.",
       "11:00 a.m. - 7:00 p.m."
@@ -18806,7 +18737,7 @@
     {
      "slug": "local-x-design",
      "name": "Local x Design",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
@@ -19469,7 +19400,7 @@
     {
      "slug": "the-den",
      "name": "The Den",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 9:00 p.m."
      ],
@@ -19496,7 +19427,7 @@
     {
      "slug": "qualcomm-caf",
      "name": "Qualcomm Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 4:00 p.m."
@@ -20037,7 +19968,7 @@
     {
      "slug": "gateway-caf",
      "name": "Gateway Café",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "8:00 a.m. - 10:30 a.m.",
       "11:00 a.m. - 6:00 p.m."
@@ -20204,16 +20135,6 @@
             "Fish",
             "Soybeans",
             "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Lamb Kofta Ball",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "High Carbon Footprint"
            ]
           },
           {
@@ -20510,18 +20431,6 @@
            ]
           },
           {
-           "name": "Mushroom and Kale Eggs Scramble",
-           "tags": [
-            "egg",
-            "vegetarian-option"
-           ],
-           "icons": [
-            "Egg",
-            "Vegetarian Option",
-            "Medium Carbon Footprint"
-           ]
-          },
-          {
            "name": "Potato Wedges",
            "tags": [
             "vegan-option"
@@ -20532,15 +20441,11 @@
            ]
           },
           {
-           "name": "Vegan Quiche",
+           "name": "Mung Bean Patty",
            "tags": [
-            "wheat",
-            "gluten",
             "vegan-option"
            ],
            "icons": [
-            "Wheat",
-            "Gluten",
             "Vegan Option",
             "Low Carbon Footprint"
            ]
@@ -30251,28 +30156,6 @@
            ]
           },
           {
-           "name": "Lemon Dill Salmon",
-           "tags": [
-            "fish",
-            "soybeans"
-           ],
-           "icons": [
-            "Fish",
-            "Soybeans",
-            "Low Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Lamb Kofta Ball",
-           "tags": [
-            "halal"
-           ],
-           "icons": [
-            "Halal",
-            "High Carbon Footprint"
-           ]
-          },
-          {
            "name": "Falafel",
            "tags": [
             "vegan-option",
@@ -30339,16 +30222,6 @@
             "Milk",
             "Vegetarian Option",
             "Medium Carbon Footprint"
-           ]
-          },
-          {
-           "name": "Crispy Chickpeas",
-           "tags": [
-            "vegan-option"
-           ],
-           "icons": [
-            "Vegan Option",
-            "Low Carbon Footprint"
            ]
           }
          ]
