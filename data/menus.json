@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:01:18-08:00",
+ "generated_at": "2026-12-30T15:39:06-08:00",
  "dates": [
   {
    "date": "20261229",
@@ -5846,7 +5846,7 @@
     {
      "slug": "caf-3",
      "name": "Café 3",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
@@ -7733,7 +7733,7 @@
     {
      "slug": "clark-kerr",
      "name": "Clark Kerr",
-     "status": "Now Open",
+     "status": "Now Closed",
      "hours": [
       "7:00 a.m. - 10:00 a.m.",
       "11:00 a.m. - 3:00 p.m.",
